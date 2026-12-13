@@ -1,0 +1,14 @@
+{
+  "run": "gemma__pot",
+  "split": "val",
+  "rows": 300,
+  "samples_per_row": 1,
+  "seconds": 75.7,
+  "status_counts": {
+    "ok": 259,
+    "error": 40,
+    "no_output": 1
+  },
+  "rows_without_answer": 41,
+  "fallback_rows": 41
+}
