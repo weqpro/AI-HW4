@@ -1,0 +1,15 @@
+data/
+outputs/raw/
+outputs/models/
+outputs/logs/
+**/__pycache__/
+.pytest_cache/
+*.safetensors
+*.bin
+.ipynb_checkpoints/
+kaggle.json
+.env
+.claude/settings.local.json
+.claude/
+CLAUDE.md
+access_token

@@ -1,0 +1,12 @@
+# GPU run (Colab A100). vLLM pins compatible torch/transformers versions; install it first.
+vllm
+peft
+trl
+datasets
+accelerate
+huggingface_hub
+kaggle
+pandas
+matplotlib
+pytest
+nbformat
