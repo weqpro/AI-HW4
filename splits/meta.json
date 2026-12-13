@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "val": 300,
+  "lockbox": 150,
+  "dev": 1076,
+  "columns": {
+    "id": "id",
+    "problem": "statement",
+    "answer": "answer",
+    "skill": "skill",
+    "hint": "hints",
+    "wrong": "typical_errors"
+  },
+  "skills": 29
+}
