@@ -1,0 +1,11 @@
+{
+  "run": "mamay__plan",
+  "split": "val",
+  "rows": 300,
+  "samples_per_row": 1,
+  "seconds": 66.0,
+  "status_counts": {
+    "ok": 300
+  },
+  "rows_without_answer": 0
+}

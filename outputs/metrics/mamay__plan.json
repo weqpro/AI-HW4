@@ -1,0 +1,146 @@
+{
+  "run": "mamay__plan",
+  "split": "val",
+  "n": 300,
+  "accuracy": 0.8267,
+  "ci95": [
+    0.7833,
+    0.87
+  ],
+  "categories": {
+    "correct": 248,
+    "format_only": 1,
+    "typical_wrong": 0,
+    "no_answer": 0,
+    "other_wrong": 51
+  },
+  "per_skill": {
+    "F-REDUCE": {
+      "n": 11,
+      "acc": 0.1818
+    },
+    "F-MIXED": {
+      "n": 7,
+      "acc": 0.4286
+    },
+    "N-ROUND": {
+      "n": 12,
+      "acc": 0.5
+    },
+    "N-SUB-MULTI": {
+      "n": 12,
+      "acc": 0.5
+    },
+    "N-ADD-MULTI": {
+      "n": 12,
+      "acc": 0.75
+    },
+    "N-DIVTEST": {
+      "n": 12,
+      "acc": 0.75
+    },
+    "D-SUB": {
+      "n": 12,
+      "acc": 0.75
+    },
+    "N-GCD": {
+      "n": 10,
+      "acc": 0.8
+    },
+    "U-TIME": {
+      "n": 10,
+      "acc": 0.8
+    },
+    "N-DIVREM": {
+      "n": 11,
+      "acc": 0.8182
+    },
+    "D-ADD": {
+      "n": 11,
+      "acc": 0.8182
+    },
+    "P-PCT": {
+      "n": 12,
+      "acc": 0.8333
+    },
+    "N-ORDER": {
+      "n": 12,
+      "acc": 0.8333
+    },
+    "D-MUL10": {
+      "n": 12,
+      "acc": 0.8333
+    },
+    "U-MASS": {
+      "n": 11,
+      "acc": 0.9091
+    },
+    "U-LEN": {
+      "n": 11,
+      "acc": 0.9091
+    },
+    "WORD-2": {
+      "n": 11,
+      "acc": 0.9091
+    },
+    "N-MUL-MULTI": {
+      "n": 12,
+      "acc": 0.9167
+    },
+    "G-VOL": {
+      "n": 8,
+      "acc": 1.0
+    },
+    "MOTION": {
+      "n": 12,
+      "acc": 1.0
+    },
+    "G-AREA": {
+      "n": 3,
+      "acc": 1.0
+    },
+    "AVG": {
+      "n": 12,
+      "acc": 1.0
+    },
+    "EQ-MUL": {
+      "n": 11,
+      "acc": 1.0
+    },
+    "EQ-ADD-SUB": {
+      "n": 11,
+      "acc": 1.0
+    },
+    "N-DIV-MULTI": {
+      "n": 11,
+      "acc": 1.0
+    },
+    "G-PERIM": {
+      "n": 3,
+      "acc": 1.0
+    },
+    "N-POWER": {
+      "n": 8,
+      "acc": 1.0
+    },
+    "N-LCM": {
+      "n": 8,
+      "acc": 1.0
+    },
+    "WORD-1": {
+      "n": 12,
+      "acc": 1.0
+    }
+  },
+  "vs": {
+    "baseline": "mamay__cot",
+    "delta": -0.0333,
+    "delta_ci95": [
+      -0.0833,
+      0.0133
+    ],
+    "new_only_correct": 23,
+    "old_only_correct": 33,
+    "mcnemar_p": 0.2288
+  }
+}
