@@ -1,0 +1,12 @@
+{
+  "run": "mamay-sft-merged__pot__lim20",
+  "split": "val",
+  "rows": 20,
+  "samples_per_row": 1,
+  "seconds": 10.5,
+  "status_counts": {
+    "ok": 20
+  },
+  "rows_without_answer": 0,
+  "fallback_rows": 0
+}
