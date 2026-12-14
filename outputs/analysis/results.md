@@ -31,7 +31,7 @@
 | mamay__direct | base | 70.0 [65.0–75.0] | 1 | 0 | 0 | 89 | 1 | 8.5 |
 | mamay__pot_fb | base | 67.0 [61.3–72.3] | 0 | 0 | 0 | 99 | 1 | 55.7 |
 | mamay__pot | base | 63.0 [57.3–68.7] | 0 | 0 | 14 | 97 | 1 | 55.7 |
-| mamay-sft-merged__pot_sc | fine-tuned | 99.3 [98.3–100.0] | 0 | 0 | 0 | 2 | 6 | 237.6 |
-| mamay-sft-merged__pot_sc_fb | fine-tuned | 99.3 [98.3–100.0] | 0 | 0 | 0 | 2 | 6 | 237.6 |
-| mamay-sft-merged__pot_fb | fine-tuned | 97.3 [95.3–99.0] | 0 | 0 | 0 | 8 | 1 | 77.2 |
-| mamay-sft-merged__pot | fine-tuned | 97.0 [95.0–98.7] | 0 | 0 | 1 | 8 | 1 | 77.2 |
+| mamay-sft-merged__pot_sc | fine-tuned | 99.3 [98.3–100.0] | 0 | 0 | 0 | 2 | 6 | 2726.6 |
+| mamay-sft-merged__pot_sc_fb | fine-tuned | 99.3 [98.3–100.0] | 0 | 0 | 0 | 2 | 6 | 2726.6 |
+| mamay-sft-merged__pot_fb | fine-tuned | 97.3 [95.3–99.0] | 0 | 0 | 0 | 8 | 1 | 692.7 |
+| mamay-sft-merged__pot | fine-tuned | 97.0 [95.0–98.7] | 0 | 0 | 1 | 8 | 1 | 692.7 |
