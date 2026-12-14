@@ -35,7 +35,7 @@ def make_fixture(tmp: Path) -> dict:
     pd.DataFrame({"id": test["id"][::-1], "answer": 0}).to_csv(data / "sample_submission.csv", index=False)
     env = dict(os.environ, HW4_DATA_DIR=str(data), HW4_SPLITS_DIR=str(tmp / "splits"),
                HW4_OUT_DIR=str(tmp / "outputs"), HW4_SUBMISSIONS_DIR=str(tmp / "submissions"),
-               HW4_DOCS_DIR=str(tmp / "docs"), HW4_VAL_SIZE="20", HW4_LOCKBOX_SIZE="10")
+               HW4_IMAGES_DIR=str(tmp / "images"), HW4_VAL_SIZE="20", HW4_LOCKBOX_SIZE="10")
     env.pop("HW4_UNLOCK_LOCKBOX", None)
     return env
 

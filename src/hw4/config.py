@@ -22,7 +22,7 @@ SFT_DIR = RAW_DIR / "sft"
 MODELS_DIR = OUT_DIR / "models"
 ANALYSIS_DIR = OUT_DIR / "analysis"
 SUBMISSIONS_DIR = Path(os.environ.get("HW4_SUBMISSIONS_DIR", ROOT / "submissions"))
-DOCS_DIR = Path(os.environ.get("HW4_DOCS_DIR", ROOT / "docs"))
+IMAGES_DIR = Path(os.environ.get("HW4_IMAGES_DIR", ROOT / "images"))  # figures for report.md (GitHub Pages)
 
 
 def resolve(model: str) -> str:

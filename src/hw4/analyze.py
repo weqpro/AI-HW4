@@ -7,7 +7,7 @@ Writes (Claude Code may read these; they contain no problem text)
   outputs/analysis/per_skill.md      per-skill accuracy for the key runs
   outputs/analysis/comparisons.md    paired tests: fine-tuned vs best prompting, and more
   outputs/analysis/training.md       teacher / synthetic / training summaries
-  outputs/analysis/*.png             figures (also copied to docs/assets/ for GitHub Pages)
+  outputs/analysis/*.png             figures (also copied to images/ for report.md)
 Writes (human-only, contains problem text)
   outputs/raw/error_samples.md       wrong answers by skill and category, for your own error analysis
 """
@@ -20,7 +20,7 @@ import shutil
 import pandas as pd
 
 from src.hw4eval import score as referee
-from .config import ANALYSIS_DIR, DOCS_DIR, METRICS_DIR, PREDS_DIR, RAW_DIR, ensure_dirs
+from .config import ANALYSIS_DIR, IMAGES_DIR, METRICS_DIR, PREDS_DIR, RAW_DIR, ensure_dirs
 
 BASE_TAGS = {"gemma", "mamay"}
 REFERENCE_TAGS = {"qwen8", "qwen4"}
@@ -238,10 +238,9 @@ def main() -> None:
         loss_curves(ANALYSIS_DIR / "training_curves.png", dict(list(curves.items())[:4]))
 
     error_samples(key_runs)
-    assets = DOCS_DIR / "assets"
-    assets.mkdir(parents=True, exist_ok=True)
+    IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     for png in ANALYSIS_DIR.glob("*.png"):
-        shutil.copy(png, assets / png.name)
+        shutil.copy(png, IMAGES_DIR / png.name)
     top = best.sort_values("acc", ascending=False)[["run", "acc"]].head(5)
     print("best runs: " + ", ".join(f"{r.run}={pct(r.acc)}%" for r in top.itertuples()))
 

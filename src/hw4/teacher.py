@@ -1,7 +1,7 @@
 """Teacher data: Qwen3 writes Python solutions; keep only programs whose executed answer
 equals the gold answer (rejection sampling). Uses the dev split only (never val/lockbox/test).
 
-    python -m src.hw4.teacher --teacher qwen8 --n 4
+    python -m src.hw4.teacher --teacher qwen4 --n 4
     python -m src.hw4.teacher --teacher stub --limit 20          # CPU smoke test
 
 The teacher sees the hint (allowed: train data) but never the gold answer. The saved
@@ -65,7 +65,7 @@ def solve_and_verify(backend, rows: list[dict], n: int, temperature: float, use_
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--teacher", default="qwen8")
+    ap.add_argument("--teacher", default="qwen4")
     ap.add_argument("--n", type=int, default=4)
     ap.add_argument("--temperature", type=float, default=0.7)
     ap.add_argument("--keep", type=int, default=2, help="max distinct verified programs per problem")

@@ -1,6 +1,6 @@
 """BONUS: synthetic problems made by an OPEN model (Qwen3), answers verified by agreement.
 
-    python -m src.hw4.synth --teacher qwen8 --per-skill 40
+    python -m src.hw4.synth --teacher qwen4 --per-skill 40
     python -m src.hw4.synth --teacher stub --per-skill 3          # CPU smoke test
 
 1. For each skill, Qwen3 sees a few dev problems of that skill and writes new ones
@@ -55,7 +55,7 @@ def too_close(candidate: set[str], index: dict[str, set[int]], pool: list[set[st
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--teacher", default="qwen8")
+    ap.add_argument("--teacher", default="qwen4")
     ap.add_argument("--per-skill", type=int, default=40, help="target new problems per skill")
     ap.add_argument("--batch", type=int, default=5, help="problems requested per generation call")
     ap.add_argument("--n", type=int, default=4)
