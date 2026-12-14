@@ -1,0 +1,30 @@
+{
+  "name": "mamay-sft-smoke",
+  "base_model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+  "data": [
+    "teacher_pot.jsonl"
+  ],
+  "examples": 16,
+  "sources": {
+    "teacher": 16,
+    "synthetic": 0
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_regex": ".*language_model.*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)",
+    "target_modules": 238
+  },
+  "epochs": 1.0,
+  "lr": 0.0002,
+  "batch": 4,
+  "grad_accum": 4,
+  "max_len": 1536,
+  "seed": 42,
+  "precision": "bf16",
+  "minutes": 0.3,
+  "loss_first": [],
+  "loss_last": [],
+  "loss_curve": []
+}

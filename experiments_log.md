@@ -20,4 +20,5 @@ One row per run, including failures. Delta and p are from `--compare` against th
 | 12-14 01:55 | gemma__pot | 0.703 | [0.650, 0.753] | -0.157 [-0.220, -0.093] | <0.001 | Q4; 41 rows no answer (code errors) |
 | 12-14 01:55 | gemma__direct | 0.630 | [0.577, 0.683] | -0.230 [-0.287, -0.170] | <0.001 | Q4 |
 | 12-14 02:10 | teacher qwen4 n=4 (dev) | yield 0.910 | | | | Q5; 1791 verified programs; not a test-eligible model |
+| 12-14 02:45 | mamay-sft (LoRA train) | train loss 0.596 -> 0.185 | | | | Q6; 2 epochs, 31 min on L4 |
 
