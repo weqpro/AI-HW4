@@ -133,14 +133,14 @@
     }
   },
   "vs": {
-    "baseline": "gemma__plan",
-    "delta": 0.0833,
+    "baseline": "mamay-sft-merged__pot_sc",
+    "delta": -0.02,
     "delta_ci95": [
-      0.0433,
-      0.1233
+      -0.04,
+      -0.0033
     ],
-    "new_only_correct": 32,
+    "new_only_correct": 1,
     "old_only_correct": 7,
-    "mcnemar_p": 0.0001
+    "mcnemar_p": 0.0703
   }
 }

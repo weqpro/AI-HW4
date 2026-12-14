@@ -24,4 +24,10 @@ One row per run, including failures. Delta and p are from `--compare` against th
 | 12-14 02:51 | mamay-sft-merged__pot_sc | 0.993 | [0.983, 1.000] | +0.103 [0.070, 0.137] | <0.001 | Q7; new best; +0.150 vs base pot_sc (p<0.001); _fb identical |
 | 12-14 02:51 | mamay-sft-merged__pot_fb | 0.973 | [0.953, 0.990] | +0.083 [0.043, 0.123] | <0.001 | Q7 |
 | 12-14 02:51 | mamay-sft-merged__pot | 0.970 | [0.950, 0.987] | +0.080 [0.040, 0.120] | <0.001 | Q7; 1 no-answer |
+| 12-14 03:20 | mamay-sft-merged pot, pot_sc (test) | test, not scored | | | | Q8; 4 submission files, all pass check; final_1 vs final_2 differ on 145/3561 rows |
 
+
+## Submissions
+- `submissions/final_1.csv`: mamay-sft-merged__pot_sc, val 0.993 [0.983, 1.000] (first choice)
+- `submissions/final_2.csv`: mamay-sft-merged__pot_fb, val 0.973 [0.953, 0.990] (second choice)
+- pot_sc vs pot_fb on val: -0.020, 95% CI [-0.040, -0.003], p=0.070

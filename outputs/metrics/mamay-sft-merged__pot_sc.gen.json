@@ -1,12 +1,13 @@
 {
   "run": "mamay-sft-merged__pot_sc",
-  "split": "val",
-  "rows": 300,
+  "split": "test",
+  "rows": 3561,
   "samples_per_row": 6,
-  "seconds": 237.6,
+  "seconds": 2726.6,
   "status_counts": {
-    "ok": 1794,
-    "error": 6
+    "ok": 21257,
+    "error": 103,
+    "no_output": 6
   },
   "rows_without_answer": 0,
   "fallback_rows": 0

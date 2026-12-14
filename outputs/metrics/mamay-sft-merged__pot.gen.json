@@ -1,13 +1,14 @@
 {
   "run": "mamay-sft-merged__pot",
-  "split": "val",
-  "rows": 300,
+  "split": "test",
+  "rows": 3561,
   "samples_per_row": 1,
-  "seconds": 77.2,
+  "seconds": 692.7,
   "status_counts": {
-    "ok": 299,
-    "no_output": 1
+    "ok": 3535,
+    "no_output": 22,
+    "error": 4
   },
-  "rows_without_answer": 1,
-  "fallback_rows": 1
+  "rows_without_answer": 26,
+  "fallback_rows": 26
 }
