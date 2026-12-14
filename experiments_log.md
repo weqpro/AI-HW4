@@ -25,6 +25,12 @@ One row per run, including failures. Delta and p are from `--compare` against th
 | 12-14 02:51 | mamay-sft-merged__pot_fb | 0.973 | [0.953, 0.990] | +0.083 [0.043, 0.123] | <0.001 | Q7 |
 | 12-14 02:51 | mamay-sft-merged__pot | 0.970 | [0.950, 0.987] | +0.080 [0.040, 0.120] | <0.001 | Q7; 1 no-answer |
 | 12-14 03:20 | mamay-sft-merged pot, pot_sc (test) | test, not scored | | | | Q8; 4 submission files, all pass check; final_1 vs final_2 differ on 145/3561 rows |
+| 12-14 04:12 | gemma__pot_fs_sc | 0.950 | [0.927, 0.973] | -0.043 [-0.067, -0.023] | <0.001 | Q10; best base run; +0.060 vs gemma__plan (p=0.006); _fb identical |
+| 12-14 04:12 | gemma__pot_fs_fb | 0.937 | [0.910, 0.963] | -0.057 [-0.083, -0.033] | <0.001 | Q10 |
+| 12-14 04:12 | gemma__pot_fs | 0.927 | [0.897, 0.953] | -0.067 [-0.097, -0.040] | <0.001 | Q10; 3 no-answer |
+| 12-14 04:12 | mamay__pot_fs_sc | 0.927 | [0.897, 0.953] | -0.067 [-0.097, -0.040] | <0.001 | Q10; +0.083 vs mamay__pot_sc (p=0.002); _fb identical |
+| 12-14 04:12 | mamay__pot_fs_fb | 0.910 | [0.877, 0.940] | -0.083 [-0.113, -0.053] | <0.001 | Q10 |
+| 12-14 04:12 | mamay__pot_fs | 0.903 | [0.870, 0.937] | -0.090 [-0.127, -0.060] | <0.001 | Q10; 4 no-answer |
 
 
 ## Submissions
