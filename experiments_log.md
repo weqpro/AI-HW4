@@ -32,6 +32,8 @@ One row per run, including failures. Delta and p are from `--compare` against th
 | 12-14 04:12 | mamay__pot_fs_fb | 0.910 | [0.877, 0.940] | -0.083 [-0.113, -0.053] | <0.001 | Q10 |
 | 12-14 04:12 | mamay__pot_fs | 0.903 | [0.870, 0.937] | -0.090 [-0.127, -0.060] | <0.001 | Q10; 4 no-answer |
 | 12-14 04:20 | synth qwen4 per-skill 40 | 278 kept / 1160 target | | | | Q11; decontamination filter (Jaccard 0.5 vs val/lockbox/test) removes most templated-skill candidates; weak skills barely covered |
+| 12-14 05:05 | mamay-sft-synth-merged__pot_sc | 0.967 | [0.947, 0.987] | -0.027 [-0.047, -0.010] | 0.022 | Q12; worse than Q7 SFT (same strategy); _fb identical |
+| 12-14 05:05 | mamay-sft-synth-merged__pot | 0.957 | [0.933, 0.977] | -0.037 vs best; -0.013 [-0.040, 0.010] vs Q7 pot | 0.455 (vs Q7 pot) | Q12; _fb identical; 0 no-answer |
 
 
 ## Submissions
